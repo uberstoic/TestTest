@@ -12,9 +12,7 @@ docker build -t tabular-mlserver .
 
 ### 2) Запуск контейнера
 ```bash
-docker run --rm --name tabular \
-  -p 8080:8080 -p 8081:8081 -p 8082:8082 \
-  tabular-mlserver
+docker run --name tabular -p 8080:8080 tabular-mlserver
 ```
 
 ### 3) Курлы (в другом терминале):
