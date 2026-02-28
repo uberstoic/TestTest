@@ -23,6 +23,10 @@ curl -i http://localhost:8080/v2/models/tabular-playground/ready
 curl -sS -H 'content-type: application/json' \
   http://localhost:8080/v2/models/tabular-playground/infer \
   --data-binary @request.json | python3 -m json.tool
+
+curl -i -H 'content-type: application/json'  \
+  http://localhost:8080/v2/models/tabular-playground/infer \
+  --data-binary @bad.json
 ```
 
 ### под капотом работает вот так:
