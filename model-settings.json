@@ -1,0 +1,8 @@
+{
+  "name": "tabular-playground",
+  "version": "v1",
+  "implementation": "model.TabularPlaygroundModel",
+  "parameters": {
+    "uri": "model.pkl"
+  }
+}

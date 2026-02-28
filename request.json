@@ -1,0 +1,25 @@
+{
+  "parameters": { "content_type": "pd" },
+  "inputs": [
+    { "name": "product_code", "datatype": "BYTES", "parameters": { "content_type": "str" }, "shape": [1], "data": ["C"] },
+    { "name": "attribute_0",  "datatype": "BYTES", "parameters": { "content_type": "str" }, "shape": [1], "data": ["material_7"] },
+    { "name": "attribute_1",  "datatype": "BYTES", "parameters": { "content_type": "str" }, "shape": [1], "data": ["material_8"] },
+
+    { "name": "loading",        "datatype": "FP32", "shape": [1], "data": [154.02] },
+    { "name": "measurement_3",  "datatype": "FP32", "shape": [1], "data": [19.532] },
+    { "name": "measurement_4",  "datatype": "FP32", "shape": [1], "data": [11.017] },
+    { "name": "measurement_5",  "datatype": "FP32", "shape": [1], "data": [15.639] },
+    { "name": "measurement_6",  "datatype": "FP32", "shape": [1], "data": [16.709] },
+    { "name": "measurement_7",  "datatype": "FP32", "shape": [1], "data": [10.057] },
+    { "name": "measurement_8",  "datatype": "FP32", "shape": [1], "data": [20.201] },
+    { "name": "measurement_9",  "datatype": "FP32", "shape": [1], "data": [11.106] },
+    { "name": "measurement_10", "datatype": "FP32", "shape": [1], "data": [16.637] },
+    { "name": "measurement_11", "datatype": "FP32", "shape": [1], "data": [20.719] },
+    { "name": "measurement_12", "datatype": "FP32", "shape": [1], "data": [12.824] },
+    { "name": "measurement_13", "datatype": "FP32", "shape": [1], "data": [16.067] },
+    { "name": "measurement_14", "datatype": "FP32", "shape": [1], "data": [15.181] },
+    { "name": "measurement_15", "datatype": "FP32", "shape": [1], "data": [18.546] },
+    { "name": "measurement_16", "datatype": "FP32", "shape": [1], "data": [19.402] },
+    { "name": "measurement_17", "datatype": "FP32", "shape": [1], "data": [643.086] }
+  ]
+}
